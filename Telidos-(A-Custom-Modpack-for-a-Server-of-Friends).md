@@ -1,1 +1,0 @@
-This wiki will detail the abilities of different origins, how mods interact with the world, and other miscellaneous things.
