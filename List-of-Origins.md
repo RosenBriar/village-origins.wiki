@@ -53,3 +53,20 @@ This is one of the only origins that has no drawbacks. Consequentially, it is al
 > "Big boned- that is, taken literally."
 
 The giant is a bulkhead of a human. They cannot wear iron, diamond, or netherite armor (excluding helmets), but while wearing a full suit of armor, they gain additional defense. Its strongest power is increased defense and health.
+
+## Trailblazer
+`human:trailblazer`
+> "Through sand and clay, the song of the valley rings with awe."
+
+This origin specializes in horses, mules, donkeys, and sustaining yourself through a long journey. Zombies will drop mushrooms at a small chance and skeleton's bones can be used alongside one mushroom to create mushroom stew. Its strongest power is the buff to stews, offering far more hunger and saturation.
+
+---
+# Sublime Pack
+`village-origins/data/sublime`
+> The Sublime Pack is for powerful yet limiting origins that are perfect for committed roleplay. As the name implies, most of these origins are to do with gods and spirits/concepts and essences.
+
+## Moonchild
+`sublime:moonchild`
+> "What is moonlight without her patron to bring out its natural beauty?"
+
+The Moonchild is a child of the gods, only willing to eat that which is worthy to be eaten by them. They possess significant mobility, but their diet pool is tiny compared to most other origins. Its strongest power is forcing levitation on anything it punches.
