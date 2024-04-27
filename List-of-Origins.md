@@ -1,3 +1,14 @@
+# General Pack
+`village-origins/data/general`
+> The General Pack is the residence of the default origin and all global powers.
+
+## Common
+`general:common`
+> "You have no distinct identity, or are still developing one for yourself. Perhaps someone else is developing one for you?"
+
+This is the default origin that is granted the first time a player joins a world. The only way to access the other origins is with commands or the Orb of Origin.
+
+---
 # Unique Pack
 `village-origins/data/unique`
 > The Unique Pack is filled with origins made specifically for certain people, usually as custom requests. However, it also contains origins without another pack to call home.
@@ -18,4 +29,27 @@ Dragonborn is a low-intrusion origin that is the closest to a vanilla Minecraft 
 `unique:coreforged`
 > "Runs off of 100% non-renewables!" Origin requested and designed for **Rainbow_pickaxe**.
 
-Coreforged is arguably the most powerful origin in this datapack. It is incapable of eating normal food, instead consuming coals, lava, and alcohol. Its most powerful ability is the ability to create shells that give buffs to its user indefinitely.
+Coreforged is arguably the most powerful origin in this datapack. It is incapable of eating normal food, instead consuming coals, lava, and alcohol. Its strongest power is to create shells that give buffs to its user indefinitely.
+
+## Harpy
+`unique:harpy`
+> "As mermaids were for sailors, harpies are for pilots." Origin was not requested by anyone in particular.
+
+Harpy is (at the moment of writing this) the only origin with the intrinsic ability to fly. For those familiar with the Elytrian origin from the base Origins mod, this origin is very similar. Its strongest power is the ability to propel itself off of the ground and in the air.
+
+---
+# Humanity Pack
+`village-origins/data/human`
+> The Humanity Pack is designed for low-intrusion origins that are generally weaker and are more in line with the vanilla experience.
+
+## Monk
+`human:monk`
+> "Sat on a rock so long they gained enlightenment."
+
+This is one of the only origins that has no drawbacks. Consequentially, it is also one of the weakest. Its strongest power is the ability to deal one additional damage when using your fists.
+
+## Giant
+`human:giant`
+> "Big boned- that is, taken literally."
+
+The giant is a bulkhead of a human. They cannot wear iron, diamond, or netherite armor (excluding helmets), but while wearing a full suit of armor, they gain additional defense. Its strongest power is increased defense and health.
