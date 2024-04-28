@@ -1,5 +1,4 @@
 # General Pack
-`village-origins/data/general`
 > The General Pack is the residence of the default origin and all global powers.
 
 ## Common
@@ -10,7 +9,6 @@ This is the default origin that is granted the first time a player joins a world
 
 ---
 # Unique Pack
-`village-origins/data/unique`
 > The Unique Pack is filled with origins made specifically for certain people, usually as custom requests. However, it also contains origins without another pack to call home.
 
 ## Lizardfolk
@@ -39,7 +37,6 @@ Harpy is (at the moment of writing this) the only origin with the intrinsic abil
 
 ---
 # Humanity Pack
-`village-origins/data/human`
 > The Humanity Pack is designed for low-intrusion origins that are generally weaker and are more in line with the vanilla experience.
 
 ## Monk
@@ -62,7 +59,6 @@ This origin specializes in horses, mules, donkeys, and sustaining yourself throu
 
 ---
 # Sublime Pack
-`village-origins/data/sublime`
 > The Sublime Pack is for powerful yet limiting origins that are perfect for committed roleplay. As the name implies, most of these origins are to do with gods and spirits/concepts and essences.
 
 ## Moonchild
