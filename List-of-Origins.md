@@ -57,3 +57,8 @@ This origin specializes in horses, mules, donkeys, and sustaining yourself throu
 > "What is moonlight without her patron to bring out its natural beauty?"
 
 The Moonchild is a child of the gods, only willing to eat that which is worthy to be eaten by them. They possess significant mobility, but their diet pool is tiny compared to most other origins. Its strongest power is forcing levitation on anything it punches.
+
+## Watcher
+> "What lurks between a portal and its destination?"
+
+The Watcher is a swift being born of something not quite in any world. This origin can dash forward and enter a berserk state in which damage dealt and taken is increased, and has night vision in deep places, but has a diet limited to Netherian foods and is immune to positive potion effects.
